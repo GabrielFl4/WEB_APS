@@ -21,7 +21,7 @@
 
 ## 👥 Grupo de Apresentação
 - **Gabriel Morandim Rodrigues**  -> Integração ao Android e desenvolvimento do BD.
-- **Igor Cremasco Viotto**        -> Interface WEB e lógica da API em JS.
+- **Igor Cremasco Viotto**        -> Interface WEB (JavaScript + HTML e CSS) e Backend (API) em Java.
 - **Joao Vitor Souza Guarizo**    ->
 - **Paulo Cesar Magrin de Souza** ->
 - **Matheus Pedroza Jorge Moita** ->
